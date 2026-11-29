@@ -247,6 +247,14 @@
         <div class="news-items">
           <!-- Always visible items (first 5) -->
           <div class="news-item">
+            <span class="news-icon">🚀</span>
+            <span class="news-date">Nov 2026</span>
+            <span class="news-text">Released <a href="https://mvp-ai-lab.github.io/SpatialArena/">SpatialArena</a>, an open
+              <span class="highlight">arena for geometric foundation models</span>
+              (<a href="https://arxiv.org/abs/2611.32816">paper</a>, <a href="https://github.com/mvp-ai-lab/SpatialArena">code</a>,
+              <a href="https://huggingface.co/datasets/mvp-lab/SpatialArena-Dataset">data</a>)!</span>
+          </div>
+          <div class="news-item">
             <span class="news-icon">😎</span>
             <span class="news-date">Apr 2026</span>
             <span class="news-text">I rejected <span class="highlight">the request for serving as a reviewer</span> of 
@@ -414,12 +422,50 @@
       <div class="pub-hint">
         <i class="fas fa-lightbulb"></i>
         <span class="tooltip-text">Hover or tap the lightbulb beside author names to see the main idea</span>
-        <span class="pub-count"><i class="fas fa-file-alt"></i> 10 publications</span>
+        <span class="pub-count"><i class="fas fa-file-alt"></i> 11 publications</span>
       </div>
 
       <!-- Responsive Slider Container -->
       <div class="publications-slider-container" id="pubSliderContainer">
         <div class="publications-slider" id="publicationsSlider">
+          <!-- SpatialArena -->
+          <div class="publication-slide">
+            <div class="publication-card">
+              <span class="pub-card-venue-badge">arXiv 2026</span>
+              <video class="pub-card-image pub-card-video" aria-label="SpatialArena LiDAR map and trajectory replay" autoplay muted loop
+                playsinline preload="metadata" poster="./resources/spatialarena-preview.jpg">
+                <source src="./resources/spatialarena-preview.mp4" type="video/mp4">
+                <img src="./resources/spatialarena-preview.jpg" alt="SpatialArena LiDAR map and trajectory replay">
+              </video>
+              <div class="pub-card-content">
+                <h4 class="pub-card-title">SpatialArena: Where Do Geometric Foundation Models Stand?</h4>
+                <div class="pub-card-authors">
+                  <span class="idea-tooltip">
+                    <span class="highlight">Yu Chen</span><sup>&dagger;</sup>, Haosen Yang, Su Ee Tan, Zhensong Zhang,
+                    Jifei Song, Jiankang Deng <span class="idea-icon">💡</span>
+                    <span class="equal-note">&dagger; Project leader</span>
+                    <span class="tooltip-text">SpatialArena is an open arena for geometric foundation models: monocular
+                      depth, feed-forward 3D/4D reconstruction and geometry-predicting VLMs, scored on 5 tasks and 23 + 1
+                      datasets with the same metrics and deterministic alignment.</span>
+                  </span>
+                </div>
+                <div class="pub-card-links">
+                  <a href="https://arxiv.org/abs/2611.32816" target="_blank" class="pub-card-link"><i
+                      class="fas fa-file-pdf"></i> Paper</a>
+                  <a href="https://mvp-ai-lab.github.io/SpatialArena/" target="_blank" class="pub-card-link"><i
+                      class="fab fa-html5"></i> Web</a>
+                  <a href="https://github.com/mvp-ai-lab/SpatialArena" target="_blank" class="pub-card-link"><i
+                      class="fab fa-github"></i> Code</a>
+                  <a href="https://huggingface.co/datasets/mvp-lab/SpatialArena-Dataset" target="_blank" class="pub-card-link"><i
+                      class="fas fa-database"></i> Data</a>
+                  <a href="#" class="pub-card-link"
+                    onclick="alert('@article{chen2026spatialarena,\n  title={SpatialArena: Where Do Geometric Foundation Models Stand?},\n  author={Chen, Yu and Yang, Haosen and Tan, Su Ee and Zhang, Zhensong and Song, Jifei and Deng, Jiankang},\n  journal={arXiv preprint arXiv:2611.32816},\n  year={2026}\n}'); return false;"><i
+                      class="fas fa-code"></i> Cite</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <!-- FreeScale -->
           <div class="publication-slide">
             <div class="publication-card">
