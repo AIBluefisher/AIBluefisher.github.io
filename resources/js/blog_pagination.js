@@ -49,7 +49,7 @@
         container.innerHTML = currentPosts.map(post => `
             <article class="blog-post-card">
                 <div class="blog-card-image">
-                    <img src="${post.image}" alt="${post.title}" onerror="this.src='./resources/profile.jpg'">
+                    <img src="${post.image}" alt="${post.title}" onerror="this.src='./resources/media/profile.jpg'">
                     ${post.featured ? '<span class="featured-badge"><i class="fas fa-star"></i> Featured</span>' : ''}
                 </div>
                 <div class="blog-card-content">
