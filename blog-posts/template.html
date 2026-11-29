@@ -99,15 +99,8 @@
         <p>where \(\mathcal{N}(i)\) denotes neighboring Gaussians in the partition. This formulation allows us to decouple optimization without a central server.</p>
 
         <h2>Why does it matter?</h2>
-        <p>Previous large-scale SfM methods (like GraphSfM) required explicit stitching. With 3DGS, we can average raw Gaussians directly, which is differentiable and preserves details. The following video demonstrates the reconstruction of a 5km urban scene:</p>
+        <p>Previous large-scale SfM methods (like GraphSfM) required explicit stitching. With 3DGS, we can average raw Gaussians directly, which is differentiable and preserves details.</p>
 
-        <figure class="blog-figure">
-          <video controls class="blog-video" poster="../resources/phd_thesis.png">
-            <source src="../resources/blog/dogs_demo.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-          </video>
-          <figcaption>Video 1: Reconstruction of NUS campus from 20k images using DOGS (simulated).</figcaption>
-        </figure>
 
         <h2>Mathematical foundation</h2>
         <p>The consensus algorithm builds on the formulation:</p>
