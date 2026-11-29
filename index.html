@@ -6,12 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="./resources/css/all.min.css">
   <link rel="stylesheet" href="./resources/css/style.css">
-  <link rel="icon" type="image/png" sizes="16x16" href="./resources/icon.png">
   <!-- dedicated blog style -->
   <link rel="stylesheet" href="./resources/css/blog_style.css">
-  <link rel="icon" type="image/png" sizes="16x16" href="./resources/icon.png">
-  <!-- (optional: mathjax for equations) -->
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" id="MathJax-script" async></script>
+  <link rel="icon" type="image/png" sizes="16x16" href="./resources/media/icon.png">
   <title>Chen Yu | PhD Candidate @ NUS</title>
 </head>
 
@@ -21,7 +18,7 @@
   <nav class="navbar" id="navbar" aria-label="Primary">
     <div class="navbar-container">
       <a href="#home" class="navbar-logo" aria-label="Chen Yu home">
-        <img class="navbar-logo-image" src="./resources/profile.jpg" alt="Chen Yu">
+        <img class="navbar-logo-image" src="./resources/media/profile.jpg" alt="Chen Yu">
         <span>Chen Yu</span>
       </a>
 
@@ -36,7 +33,7 @@
         </div>
 
         <div class="navbar-mobile-profile">
-          <img src="./resources/profile.jpg" alt="Chen Yu">
+          <img src="./resources/media/profile.jpg" alt="Chen Yu">
           <div>
             <h4>Chen Yu</h4>
             <p>Research Scientist</p>
@@ -78,7 +75,7 @@
       <div class="profile-container">
         <div class="profile-media">
           <div class="profile-image-wrapper">
-            <img class="profile-image" alt="Chen Yu" src="./resources/profile.jpg">
+            <img class="profile-image" alt="Chen Yu" src="./resources/media/profile.jpg">
           </div>
 
           <div class="social-links">
@@ -428,11 +425,8 @@
           <div class="publication-slide">
             <div class="publication-card">
               <span class="pub-card-venue-badge">arXiv 2026</span>
-              <video class="pub-card-image pub-card-video" aria-label="SpatialArena LiDAR map and trajectory replay" autoplay muted loop
-                playsinline preload="metadata" poster="./resources/spatialarena-preview.jpg">
-                <source src="./resources/spatialarena-preview.mp4" type="video/mp4">
-                <img src="./resources/spatialarena-preview.jpg" alt="SpatialArena LiDAR map and trajectory replay">
-              </video>
+              <video class="pub-card-image pub-card-video lazy-video" aria-label="SpatialArena LiDAR map and trajectory replay" muted loop playsinline
+                preload="none" poster="./resources/spatialarena-preview.jpg" data-src="./resources/spatialarena-preview.mp4"></video>
               <div class="pub-card-content">
                 <h4 class="pub-card-title">SpatialArena: Where Do Geometric Foundation Models Stand?</h4>
                 <div class="pub-card-authors">
@@ -466,12 +460,8 @@
           <div class="publication-slide">
             <div class="publication-card">
               <span class="pub-card-venue-badge">CVPR 2026</span>
-              <video class="pub-card-image pub-card-video" aria-label="FreeScale visual preview" autoplay muted loop
-                playsinline preload="metadata" poster="./resources/freescale.gif">
-                <source src="./resources/freescale-preview.webm" type="video/webm">
-                <source src="./resources/freescale-preview.mp4" type="video/mp4">
-                <img src="./resources/freescale.gif" alt="FreeScale visual preview">
-              </video>
+              <video class="pub-card-image pub-card-video lazy-video" aria-label="FreeScale visual preview" muted loop playsinline
+                preload="none" poster="./resources/media/freescale.jpg" data-src="./resources/freescale-preview.mp4"></video>
               <div class="pub-card-content">
                 <h4 class="pub-card-title">FreeScale: Scaling 3D Scenes via Certainty-Aware Free-View Generation</h4>
                 <div class="pub-card-authors">
@@ -503,7 +493,7 @@
           <div class="publication-slide">
             <div class="publication-card">
               <span class="pub-card-venue-badge">PhD Thesis 2025</span>
-              <img class="pub-card-image" alt="PhD Thesis" src="./resources/phd_thesis.png">
+              <img class="pub-card-image" alt="PhD Thesis" src="./resources/media/phd_thesis.jpg" loading="lazy" decoding="async">
               <div class="pub-card-content">
                 <h4 class="pub-card-title">Large-Scale Neural 3D Scene Reconstruction, Rendering, and Beyond</h4>
                 <div class="pub-card-authors"><span class="highlight">Yu Chen</span></div>
@@ -524,7 +514,8 @@
           <div class="publication-slide">
             <div class="publication-card">
               <span class="pub-card-venue-badge">NeurIPS 2025</span>
-              <img class="pub-card-image" alt="DeepGfM" src="./resources/deepgfm.gif">
+              <video class="pub-card-image pub-card-video lazy-video" aria-label="DeepGfM" muted loop playsinline
+                preload="none" poster="./resources/media/deepgfm.jpg" data-src="./resources/media/deepgfm.mp4"></video>
               <div class="pub-card-content">
                 <h4 class="pub-card-title">Deep Gaussian from Motion: Exploring 3D Geometric Foundation Models for
                   Gaussian Splatting</h4>
@@ -549,7 +540,8 @@
           <div class="publication-slide">
             <div class="publication-card">
               <span class="pub-card-venue-badge">NeurIPS 2024</span>
-              <img class="pub-card-image" alt="DOGS" src="./resources/dogaussian.gif">
+              <video class="pub-card-image pub-card-video lazy-video" aria-label="DOGS" muted loop playsinline
+                preload="none" poster="./resources/media/dogaussian.jpg" data-src="./resources/media/dogaussian.mp4"></video>
               <div class="pub-card-content">
                 <h4 class="pub-card-title">DOGS: Distributed-Oriented Gaussian Splatting for Large-Scale 3D
                   Reconstruction Via Gaussian Consensus</h4>
@@ -575,7 +567,8 @@
           <div class="publication-slide">
             <div class="publication-card">
               <span class="pub-card-venue-badge">CVPR 2024</span>
-              <img class="pub-card-image" alt="MS-GS" src="./resources/anti_aliasing_gaussian.gif">
+              <video class="pub-card-image pub-card-video lazy-video" aria-label="MS-GS" muted loop playsinline
+                preload="none" poster="./resources/media/anti_aliasing_gaussian.jpg" data-src="./resources/media/anti_aliasing_gaussian.mp4"></video>
               <div class="pub-card-content">
                 <h4 class="pub-card-title">Multi-Scale 3D Gaussian Splatting for Anti-Aliased Rendering</h4>
                 <div class="pub-card-authors">Zhiwen Yan, Weng Fei Low, <span class="highlight">Yu Chen</span>, Gim Hee
@@ -599,7 +592,7 @@
           <div class="publication-slide">
             <div class="publication-card">
               <span class="pub-card-venue-badge">ICCV 2023</span>
-              <img class="pub-card-image" alt="DReg-NeRF" src="./resources/iccv23_dreg_nerf.png">
+              <img class="pub-card-image" alt="DReg-NeRF" src="./resources/media/iccv23_dreg_nerf.jpg" loading="lazy" decoding="async">
               <div class="pub-card-content">
                 <h4 class="pub-card-title">DReg-NeRF: Deep Registration for Neural Radiance Fields</h4>
                 <div class="pub-card-authors">
@@ -632,7 +625,8 @@
           <div class="publication-slide">
             <div class="publication-card">
               <span class="pub-card-venue-badge">CVPR 2023</span>
-              <img class="pub-card-image" alt="DBARF" src="./resources/cvpr23_dbarf.gif">
+              <video class="pub-card-image pub-card-video lazy-video" aria-label="DBARF" muted loop playsinline
+                preload="none" poster="./resources/media/cvpr23_dbarf.jpg" data-src="./resources/media/cvpr23_dbarf.mp4"></video>
               <div class="pub-card-content">
                 <h4 class="pub-card-title">DBARF: Deep Bundle-Adjusting Generalizable Neural Radiance Fields</h4>
                 <div class="pub-card-authors">
@@ -663,7 +657,7 @@
           <div class="publication-slide">
             <div class="publication-card">
               <span class="pub-card-venue-badge">ICRA 2023</span>
-              <img class="pub-card-image" alt="AdaSfM" src="./resources/icra23_teaser.png">
+              <img class="pub-card-image" alt="AdaSfM" src="./resources/media/icra23_teaser.jpg" loading="lazy" decoding="async">
               <div class="pub-card-content">
                 <h4 class="pub-card-title">AdaSfM: From Coarse Global to Fine Incremental Adaptive Structure from Motion
                 </h4>
@@ -696,7 +690,8 @@
           <div class="publication-slide">
             <div class="publication-card">
               <span class="pub-card-venue-badge">CVPR 2021</span>
-              <img class="pub-card-image" alt="Hybrid Rotation Averaging" src="./resources/cvpr21_ra.gif">
+              <video class="pub-card-image pub-card-video lazy-video" aria-label="Hybrid Rotation Averaging" muted loop playsinline
+                preload="none" poster="./resources/media/cvpr21_ra.jpg" data-src="./resources/media/cvpr21_ra.mp4"></video>
               <div class="pub-card-content">
                 <h4 class="pub-card-title">Hybrid Rotation Averaging: A Fast and Robust Rotation Averaging Approach</h4>
                 <div class="pub-card-authors">
@@ -724,7 +719,7 @@
           <div class="publication-slide">
             <div class="publication-card">
               <span class="pub-card-venue-badge">Pattern Recognition 2020</span>
-              <img class="pub-card-image" alt="GraphSfM" src="./resources/pr20_pku.png">
+              <img class="pub-card-image" alt="GraphSfM" src="./resources/media/pr20_pku.jpg" loading="lazy" decoding="async">
               <div class="pub-card-content">
                 <h4 class="pub-card-title">Graph-Based Parallel Large Scale Structure from Motion</h4>
                 <div class="pub-card-authors">
@@ -789,7 +784,7 @@
             <div class="experience-card-header">
               <a class="experience-card-logo-link" href="https://www.huawei.com/uk/" target="_blank"
                 rel="noopener noreferrer">
-                <img class="experience-card-logo" alt="Huawei" src="./resources/Huawei.png">
+                <img class="experience-card-logo" alt="Huawei" src="./resources/media/Huawei.png" loading="lazy" decoding="async">
               </a>
               <div class="experience-card-heading">
                 <div class="experience-card-period">Oct 2025 - Present <span class="experience-current">Current</span>
@@ -809,7 +804,7 @@
             <div class="experience-card-header">
               <a class="experience-card-logo-link" href="https://www.huawei.com/uk/" target="_blank"
                 rel="noopener noreferrer">
-                <img class="experience-card-logo" alt="Huawei" src="./resources/Huawei.png">
+                <img class="experience-card-logo" alt="Huawei" src="./resources/media/Huawei.png" loading="lazy" decoding="async">
               </a>
               <div class="experience-card-heading">
                 <div class="experience-card-period">May 2024 - Jun 2025</div>
@@ -828,7 +823,7 @@
             <div class="experience-card-header">
               <a class="experience-card-logo-link" href="https://research.google/" target="_blank"
                 rel="noopener noreferrer">
-                <img class="experience-card-logo" alt="Google Research" src="./resources/Google.png">
+                <img class="experience-card-logo" alt="Google Research" src="./resources/media/Google.png" loading="lazy" decoding="async">
               </a>
               <div class="experience-card-heading">
                 <div class="experience-card-period">Jan 2024 - Jun 2025</div>
@@ -847,7 +842,7 @@
             <div class="experience-card-header">
               <a class="experience-card-logo-link" href="https://www.segwayrobotics.com/" target="_blank"
                 rel="noopener noreferrer">
-                <img class="experience-card-logo" alt="Segway Robotics" src="./resources/segway-mark.png">
+                <img class="experience-card-logo" alt="Segway Robotics" src="./resources/media/segway-mark.png" loading="lazy" decoding="async">
               </a>
               <div class="experience-card-heading">
                 <div class="experience-card-period">Jul 2020 - Dec 2021</div>
@@ -867,7 +862,7 @@
             <div class="experience-card-header">
               <a class="experience-card-logo-link" href="https://www.segwayrobotics.com/" target="_blank"
                 rel="noopener noreferrer">
-                <img class="experience-card-logo" alt="Segway Robotics" src="./resources/segway-mark.png">
+                <img class="experience-card-logo" alt="Segway Robotics" src="./resources/media/segway-mark.png" loading="lazy" decoding="async">
               </a>
               <div class="experience-card-heading">
                 <div class="experience-card-period">Apr 2020 - Jun 2020</div>
@@ -886,7 +881,7 @@
             <div class="experience-card-header">
               <a class="experience-card-logo-link" href="https://www.tusimple.com/" target="_blank"
                 rel="noopener noreferrer">
-                <img class="experience-card-logo" alt="TuSimple" src="./resources/tusimple-mark.png">
+                <img class="experience-card-logo" alt="TuSimple" src="./resources/media/tusimple-mark.png" loading="lazy" decoding="async">
               </a>
               <div class="experience-card-heading">
                 <div class="experience-card-period">Apr 2019 - Jul 2019</div>
@@ -905,7 +900,7 @@
             <div class="experience-card-header">
               <a class="experience-card-logo-link" href="https://www.megvii.com/" target="_blank"
                 rel="noopener noreferrer">
-                <img class="experience-card-logo" alt="Megvii" src="./resources/megvii-mark.png">
+                <img class="experience-card-logo" alt="Megvii" src="./resources/media/megvii-mark.png" loading="lazy" decoding="async">
               </a>
               <div class="experience-card-heading">
                 <div class="experience-card-period">Sep 2018 - Dec 2018</div>
@@ -1675,6 +1670,17 @@
 
       updateScrollHint();
       window.addEventListener('resize', updateScrollHint);
+    })();
+  </script>
+  <script>
+    // Publication previews: load and play a video only while its card is on screen.
+    (function () {
+      const vids = document.querySelectorAll('video.lazy-video');
+      const play = v => { if (!v.src) { v.src = v.dataset.src; } const p = v.play(); if (p) p.catch(() => {}); };
+      if (!('IntersectionObserver' in window)) { vids.forEach(play); return; }
+      const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? play(e.target) : e.target.pause()),
+        { rootMargin: '200px' });
+      vids.forEach(v => io.observe(v));
     })();
   </script>
 </body>

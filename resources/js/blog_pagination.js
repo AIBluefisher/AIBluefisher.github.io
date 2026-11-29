@@ -22,7 +22,7 @@
             category: "NeRF",
             tags: ["NeRF", "math"],
             excerpt: "Deriving the rendering equations, comparison of volumetric vs. splatting, and where we can expect convergence.",
-            image: "./resources/anti_aliasing_gaussian.gif",
+            image: "./resources/media/anti_aliasing_gaussian.jpg",
             // url: "./blog-posts/nerf-vs-3dgs.html"
         },
     ];
